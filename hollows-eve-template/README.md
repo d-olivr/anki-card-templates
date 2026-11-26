@@ -11,7 +11,7 @@
 
 <br>
 
-A dark, purple-and-orange Anki card template for general study use, made for spooky season: a simple **front/back** layout with an optional example tucked behind a hint. It inherits the structure of [Anki Clover](https://github.com/d-olivr/anki-card-templates/blob/main/anki-clover-card-template), but swaps the greens for a Halloween palette, with spiderwebs in the corners, glowing accents and spooky emojis all around. Featuring a 'session' topbar plus decorated bubbles.
+A dark, purple-and-orange Anki card template for general study use, made for spooky season: a simple **front/back** layout with an optional example tucked behind a hint. It inherits the structure of [Anki Clover](https://github.com/d-olivr/anki-card-templates/tree/main/clover-card-template), but swaps the greens for a Halloween palette, with spiderwebs in the corners, glowing accents and spooky emojis all around. Featuring a 'session' topbar plus decorated bubbles.
 
 ---
 
