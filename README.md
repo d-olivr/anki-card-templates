@@ -22,9 +22,11 @@ A collection of my custom Anki card templates. Each one lives in its own folder 
 ## 🟢 Templates
 
 | Template | Description |
-|---|---|
-| 🍃 [Dark Leaf](./dark-leaf-card-template) | Simple front/back/e.g. layout with a collapsible example section, inline code, and code block theming. |
-| 🍀 [Clover](./clover-card-template) | Front/back layout with a session topbar, decorated bubbles, hint-based example, MathJax/KaTeX support, and cloze styling. |
+|-----|---|
+| &emsp;🍃 [Dark Leaf](./dark-leaf-card-template) &emsp; | Simple front/back/e.g. layout with a collapsible example section, inline code, and code block theming. |
+| &emsp;🍀 [Clover](./clover-card-template) &emsp; | Front/back layout with a session topbar, decorated bubbles, hint-based example, MathJax/KaTeX support, and cloze styling. |
+| &emsp;🎃 [Hollows Eve](./hollows-eve-template) &emsp; | Front/back layout with a session topbar, decorated bubbles, etc. but make it spooky. |
+
 
 <br>
 
